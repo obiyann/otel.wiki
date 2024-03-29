@@ -16,7 +16,7 @@ Download the [latest release of the OTEL contrib](https://github.com/open-teleme
 
 Install the OTEL collector package:
 
-`# sudo rpm -ivh otelcol-contrib_0.94.0_linux_arm64.rpm `
+`# sudo rpm -ivh otelcol-contrib_0.96.0_linux_arm64.rpm `
 
 Verify the package is properly installed by checking the version:
 
