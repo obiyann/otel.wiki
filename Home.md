@@ -1,0 +1,1 @@
+# HOWTO - Quickly setup OTEL and Datadog for metrics, logs and APM traces
