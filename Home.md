@@ -93,7 +93,12 @@ You can view the trace in Datadog by navigating to _APM > Traces_. Make sure you
 
 ![](https://github.com/obiyann/otel/blob/main/traces.png)
 
+**Voilà!**
 
 
 
+
+
+
+## Feedback:
 Comments, bugs, questions: [yannick.guillerm@datadoghq.com](mailto:yannick.guillerm@datadoghq.com)
