@@ -1,13 +1,18 @@
 # HOWTO - Quickly setup OTEL and Datadog for metrics, logs and APM traces
 
 ***
-This guide will guide you through all the steps to quickly setup an OTEL collector on an Ubuntu VM and configure it to export metrics, logs and APM traces to Datadog via the OTEL Datadog exporter. For this guide we assume that you already have a Datadog instance up and running and can access the API Key. We will also assume that you have an Ubuntu VM up and running. We will describe:
+This guide will walk you through all the steps to quickly setup an OTEL collector on an Ubuntu VM - or in a Docker container - and configure it to export metrics, logs and APM traces to Datadog via the OTEL Datadog exporter. For this guide we assume that you already have a Datadog instance up and running and can access the API Key. We will also assume that you have an Ubuntu VM up and running. We will describe:
  - How you install a distribution of the OTEL contrib on Ubuntu,
  - The OTEL configuration file,
  - How you can quickly test the configuration with cURL to send log and trace JSON payloads to the OTEL collector.
 
+At this point you can chose 2 routes:
+  * 1.a below to install the **OTEL collector on an Ubuntu VM**,
+  * 1.b below to install the **OTEL collector as a Docker container**.
+Chose wisely :)
+
 ***
-## 1. Install the OTEL contrib distribution on an Ubuntu VM
+## 1.a Install the OTEL collector distribution on an Ubuntu VM
 SSH to the Ubuntu VM from your laptop terminal.
 
 Download the [latest release of the OTEL contrib](https://github.com/open-telemetry/opentelemetry-collector-releases/releases) for your architecture. The following command downloads the OTEL contrib v0.96.0 for a VM running on Mac M1:
@@ -30,6 +35,9 @@ Verify the OTEL collector process is up and running:
 `otelcol+   57010       1  0 12:19 ?        00:00:16 /usr/bin/otelcol-contrib --config=/etc/otelcol-contrib/config.yaml`
 
 Once running the OTEL collector endpoint you will use for logs is [http://localhost:4318/v1/logs](http://localhost:4318/v1/logs) for logs and [http://localhost:4318/v1/traces](http://localhost:4318/v1/traces) for traces.
+
+## 1.b Install the OTEL collector distribution as a Docker container
+
 
 ## 2. Configure the OTEL collector for metrics, logs and APM traces
 The default OTEL contrib configuration is `/etc/otelcol-contrib/config.yaml`.
