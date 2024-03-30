@@ -36,6 +36,8 @@ Verify the OTEL collector process is up and running:
 
 Once running the OTEL collector endpoint you will use for logs is [http://localhost:4318/v1/logs](http://localhost:4318/v1/logs) for logs and [http://localhost:4318/v1/traces](http://localhost:4318/v1/traces) for traces.
 
+Go to step 2. to configure the OTEL collector.
+
 ## 1.b Install the OTEL collector distribution as a Docker container
 
 
