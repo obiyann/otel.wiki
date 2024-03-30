@@ -9,6 +9,7 @@ This guide will walk you through all the steps to quickly setup an OTEL collecto
 At this point you can chose 2 routes:
   * 1.a below to install the **OTEL collector on an Ubuntu VM**,
   * 1.b below to install the **OTEL collector as a Docker container**.
+
 Chose wisely :)
 
 ***
