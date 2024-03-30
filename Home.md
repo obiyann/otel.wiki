@@ -10,7 +10,7 @@ At this point you can chose 2 routes:
   * 1.a below to install the **OTEL collector on an Ubuntu VM**,
   * 1.b below to install the **OTEL collector as a Docker container**.
 
-Chose wisely :)
+Choose wisely :)
 
 ***
 ## 1.a Install the OTEL collector distribution on an Ubuntu VM
@@ -35,12 +35,30 @@ Verify the OTEL collector process is up and running:
 
 `otelcol+   57010       1  0 12:19 ?        00:00:16 /usr/bin/otelcol-contrib --config=/etc/otelcol-contrib/config.yaml`
 
-Once running the OTEL collector endpoint you will use for logs is [http://localhost:4318/v1/logs](http://localhost:4318/v1/logs) for logs and [http://localhost:4318/v1/traces](http://localhost:4318/v1/traces) for traces.
+Once running the OTEL collector endpoint you will use is [http://localhost:4318/v1/logs](http://localhost:4318/v1/logs) for logs and [http://localhost:4318/v1/traces](http://localhost:4318/v1/traces) for traces.
 
 _**Go to step 2. to configure the OTEL collector.**_
 
 ## 1.b Install the OTEL collector distribution as a Docker container
+With this method, we pull the OTEL collector image and run the OTEL collector as a Docker container. When we run the OTEL collector we pass it the configuration file. Please refer to step 2. for details on the configuration. **You will not run step 2.** since the OTEL collector configuration file is passed to the Docker container when we run it. You will simply download the configuration file locally on your laptop and pass it to container.
 
+Pull the latest OTEL collector image:
+
+`# docker pull otel/opentelemetry-collector-contrib`
+
+Download the OTEL collector configuration file:
+
+`# wget wget -O ./config.yaml https://github.com/obiyann/otel/raw/main/config.yaml`
+
+Run the Docker container:
+
+`# docker run -d -p 4317:4317 -p 4318:4318 -v "$(pwd)"/config.yaml:/etc/otelcol-contrib/config.yaml otel/opentelemetry-collector-contrib`
+
+This will runt the OTEL collector and map the ports 4317 (GRPC) and 4318 (HTTP) to the localhost. We pass the configuration file you just downloaded to the container.
+
+Once the container is running the OTEL collector endpoint you will use is [http://localhost:4318/v1/logs](http://localhost:4318/v1/logs) for logs and [http://localhost:4318/v1/traces](http://localhost:4318/v1/traces) for traces.
+
+_**Go to step 3. to send logs and traces to the OTEL collector with Datadog as the backend.**_
 
 ## 2. Configure the OTEL collector for metrics, logs and APM traces (#### for the Ubuntu VM option only ####)
 The default OTEL contrib configuration is `/etc/otelcol-contrib/config.yaml`.
