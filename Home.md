@@ -7,7 +7,7 @@ This guide will guide you through all the steps to quickly setup an OTEL collect
  - How you can quickly test the configuration with cURL to send log and trace JSON payloads to the OTEL collector.
 
 ***
-## 1. Install the OTEL contrib distribution on the Ubuntu VM
+## 1. Install the OTEL contrib distribution on an Ubuntu VM
 SSH to the Ubuntu VM from your laptop terminal.
 
 Download the [latest release of the OTEL contrib](https://github.com/open-telemetry/opentelemetry-collector-releases/releases) for your architecture. The following command downloads the OTEL contrib v0.96.0 for a VM running on Mac M1:
