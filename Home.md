@@ -39,7 +39,7 @@ Once running the OTEL collector endpoint you will use for logs is [http://localh
 ## 1.b Install the OTEL collector distribution as a Docker container
 
 
-## 2. Configure the OTEL collector for metrics, logs and APM traces (for the Ubuntu VM option only)
+## 2. Configure the OTEL collector for metrics, logs and APM traces (#### for the Ubuntu VM option only ####)
 The default OTEL contrib configuration is `/etc/otelcol-contrib/config.yaml`.
 
 Replace the content of the current configuration in `/etc/otelcol-contrib/config.yaml` with [this configuration](https://github.com/obiyann/otel/blob/main/config.yaml). **Replace `<YOUR_DD_API_KEY>` with your Datadog instance API key**.
