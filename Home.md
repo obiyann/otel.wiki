@@ -36,7 +36,7 @@ Verify the OTEL collector process is up and running:
 
 Once running the OTEL collector endpoint you will use for logs is [http://localhost:4318/v1/logs](http://localhost:4318/v1/logs) for logs and [http://localhost:4318/v1/traces](http://localhost:4318/v1/traces) for traces.
 
-Go to step 2. to configure the OTEL collector.
+_**Go to step 2. to configure the OTEL collector.**_
 
 ## 1.b Install the OTEL collector distribution as a Docker container
 
@@ -84,6 +84,8 @@ In the configuration framework we use for this guide, here is what we have:
   * **`metrics`**: the metrics receiver is `hostmetrics`. The processor is `batch`. Metrics are pushed to the exporter `datadog`. 
   * **`traces`**: the traces receiver is `otlp` (the OTEL collector endpoint). The processor is `batch` and `transform/example`. Traces are pushed to the exporter `datadog` (and `debug` to get the OTEL collector debug logs - visible in `journalctl`).
   * **`logs`**: the logs receiver is `otlp` (the OTEL collector endpoint). The processor is `batch` and `transform/example`. Logs are pushed to the exporter `datadog` (and `debug` to get the OTEL collector debug logs - visible in `journalctl`).
+
+_**Go to step 3. to send logs and traces to the OTEL collector with Datadog as the backend.**_
 
 ## 3. Pushing metrics, logs and traces to Datadog
 Now that the OTEL collector is configured to push metrics, logs and traces to Datadog, we can test the architecture.
