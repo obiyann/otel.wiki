@@ -29,6 +29,8 @@ Verify the OTEL collector process is up and running:
 
 `otelcol+   57010       1  0 12:19 ?        00:00:16 /usr/bin/otelcol-contrib --config=/etc/otelcol-contrib/config.yaml`
 
+Once running the OTEL collector endpoint you will use for logs is [http://localhost:4318/v1/logs](http://localhost:4318/v1/logs) for logs and [http://localhost:4318/v1/traces](http://localhost:4318/v1/traces) for traces.
+
 ## 2. Configure the OTEL collector for metrics, logs and APM traces
 The default OTEL contrib configuration is `/etc/otelcol-contrib/config.yaml`.
 
