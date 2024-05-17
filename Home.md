@@ -27,6 +27,7 @@ Install the OTEL collector package:
 Verify the package is properly installed by checking the version:
 
 `# otelcol-contrib --version
+
 otelcol-contrib version 0.96.0`
 
 Verify the OTEL collector process is up and running:
