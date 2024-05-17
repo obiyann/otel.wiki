@@ -72,7 +72,7 @@ Save the configuration file and restart the OTEL collector:
 
 You can verify the configuration is correct and the OTEL collector is running properly by checking the OTEL collector logs (in journalctl):
 
-`# journalctl`
+`# journalctl -f`
 
 Verify the OTEL collector process is up and running:
 
