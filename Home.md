@@ -116,7 +116,7 @@ Metrics are automatically collected every 10s. You can view the metrics in Datad
 ![](https://github.com/obiyann/otel/blob/main/hostmetrics.png)
 
 ### Logs
-Use the [cURL command example](https://github.com/obiyann/otel/blob/main/logs_curl_payload) to push a log JSON payload to Datadog. It is important to set the `time` and `time_observed` attributes to a recent timestamp so the log doesn't get dropped by the Datadog log ingest API (logs are dropped if older than 18 days). Use [https://www.epochconverter.com/]https://www.epochconverter.com/ to get the Unix Epoch time. Verify the cURL command doesn't return any error. You should receive a `HTTP/1.1 200 OK` response + `{"partialSuccess":{}}`.
+Use the [cURL command example](https://github.com/obiyann/otel/blob/main/logs_curl_payload) to push a log JSON payload to Datadog. It is important to set the `time` and `time_observed` attributes to a recent timestamp so the log doesn't get dropped by the Datadog log ingest API (logs are dropped if older than 18 days). Use https://www.epochconverter.com/ to get the Unix Epoch time. Verify the cURL command doesn't return any error. You should receive a `HTTP/1.1 200 OK` response + `{"partialSuccess":{}}`.
 You can view the log in Datadog by navigating to _Logs > Search_. Make sure you select a view in the past 15 min or 1 hour. In the query bar type "**Datadog was here**" (body text of the log we sent) and you should be able to see the log we just sent with cURL.
 
 ![](https://github.com/obiyann/otel/blob/main/logs.png)
