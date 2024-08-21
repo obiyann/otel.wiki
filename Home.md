@@ -53,9 +53,9 @@ Download the OTEL collector configuration file:
 
 Run the Docker container:
 
-`# docker run -d -p 4317:4317 -p 4318:4318 --name otelcol -v "$(pwd)"/config.yaml:/etc/otelcol-contrib/config.yaml otel/opentelemetry-collector-contrib --name otel-collector`
+`# docker run -d -p 4317:4317 -p 4318:4318 --name otelcol -v "$(pwd)"/config.yaml:/etc/otelcol-contrib/config.yaml otel/opentelemetry-collector-contrib`
 
-This will runt the OTEL collector and map the ports 4317 (GRPC) and 4318 (HTTP) to the localhost. We pass the configuration file you just downloaded to the container.
+This will run the OTEL collector and map the ports 4317 (GRPC) and 4318 (HTTP) to the localhost. We pass the configuration file you just downloaded to the container.
 
 Once the container is running the OTEL collector endpoint you will use is [http://localhost:4318/v1/logs](http://localhost:4318/v1/logs) for logs and [http://localhost:4318/v1/traces](http://localhost:4318/v1/traces) for traces.
 
